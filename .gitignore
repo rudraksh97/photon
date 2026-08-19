@@ -1,0 +1,11 @@
+node_modules/
+.next/
+
+# Real credentials. .env.example is committed, .env never is.
+.env
+.env.local
+
+next-env.d.ts
+*.tsbuildinfo
+
+.DS_Store
